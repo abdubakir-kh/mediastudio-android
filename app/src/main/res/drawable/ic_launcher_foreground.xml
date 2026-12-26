@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Waveform bars representing audio/video conversion -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M30,44h6v20h-6zM42,32h6v44h-6zM54,24h6v60h-6zM66,36h6v36h-6zM78,46h6v16h-6z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M24,50h4v8h-4zM54,24h6v22h-6zM66,36h6v14h-6z" />
+</vector>

@@ -2,6 +2,13 @@
 
 Android telefon uchun **100% offline** (internet ruxsatisiz) ishlaydigan ko‘p funksiyali media konverter ilovasi. **FFmpeg 9.1 Full-GPL** (`com.antonkarpenko:ffmpeg-kit-full-gpl:3.0.1`) asosida qurilgan.
 
+## Tayyor APK yuklab olish
+
+- **[MediaStudio-Offline.apk ni yuklab olish (96.6 MB)](https://github.com/abdubakir-kh/mediastudio-android/raw/apk-download/MediaStudio-Offline.apk)**
+- Android 7.0 – 15 (`arm64-v8a` + `armeabi-v7a`)
+
+O‘rnatish: yuklab olgach faylni bosing → **O‘rnatish (Install)**. Agar Play Protect ogohlantirish chiqarsa: *Batafsil → Baribir o‘rnatish*.
+
 ## Imkoniyatlar
 
 1. **Video → FLAC** — istalgan videodan sifat yo‘qotmasdan `.flac` audio ajratish (`16-bit`/`24-bit`, `44.1`/`48`/`96 kHz`, mono/stereo, siqish `0–12`, audio trek tanlash).
